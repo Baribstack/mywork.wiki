@@ -1,0 +1,1 @@
+Today we learned about inline, internal and external CSS. The how, why. when etc. here is the link to the lesson : https://mdjhoel.github.io/weather/lessons/day2.html
